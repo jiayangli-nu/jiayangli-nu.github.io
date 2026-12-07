@@ -218,6 +218,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - assets/jupyter/blog.ipynb # Unused theme demo; local preview does not require Jupyter.
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
