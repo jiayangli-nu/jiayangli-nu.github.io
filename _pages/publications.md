@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: <sup>*</sup> represents corresponding author; <sup>†</sup> represents equal contribution; <u>underlined</u> represents group members."
+description: <sup>*</sup> represents corresponding author; <sup>†</sup> represents equal contribution; <u>underlined</u> represents group members.
 sections:
 
 
@@ -11,7 +11,7 @@ sections:
     text: "Submitted Papers and Preprints"
 
   - bibquery: "@article"
-    text: "Conference/Journal Proceedings"
+    text: "Journal and Conference Papers (Published or Accepted)"
 
 years: [2026, 2025, 2024, 2023, 2022, 2021, 2020]
 

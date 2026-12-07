@@ -6,7 +6,7 @@ nav: true
 nav_order: 6
 ---
 
-I am actively seeking self-motivated Ph.D. students and postdoctoral researchers with strong mathematical and/or programming backgrounds to join my lab starting in 2026 Spring or 2026 Fall. I am also happy to host remote undergraduate research interns.  Below is a brief introduction to my research and information about the available positions.
+I am actively seeking self-motivated Ph.D. students and postdoctoral researchers with strong mathematical and/or programming backgrounds to join my lab in 2027. I am also happy to host remote undergraduate research interns. Below is a brief introduction to my research and information about the available positions.
 
 
 ### **An Introduction to My Research**
@@ -27,7 +27,7 @@ Looking ahead, I am eager to expand my research to other topics, including appli
 ### **Ph.D. Positions**
 
 
-I am looking for 1-2 self-motivated Ph.D. students to join my research group in 2026 Spring or 2026 Fall. Successful applicants should meet the following criteria.
+I am looking for 1–2 self-motivated Ph.D. students to join my research group in 2027. Successful applicants should meet the following criteria.
 
 - Strong mathematical and/or programming skills.
 
@@ -35,7 +35,7 @@ I am looking for 1-2 self-motivated Ph.D. students to join my research group in 
 
 - Good writing and communication skills in English.
 
-Successful applicants are normally considered eligible to receive a Postgraduate Scholarship (PGS) during the normative study period. The basic level of scholarship is HK$18,760 per month. Outstanding applicants are also strongly encouraged to apply for the Hong Kong PhD Fellowship scheme (HKPFS) and the Presidential Fellowship of the University of Hong Kong (HKU-PS), which offer a stipend of HK$28,100 per month plus a conference and research-related travel allowance of HK$14,000 per year. HKU will also provide HKPF and HKU-PS awardees additional living and accommodation support (HK$40,000 in the first year and HK$20,000 per year in the remaining normative study period).
+Eligible full-time Ph.D. students may receive a [Postgraduate Scholarship (PGS)](https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/postgraduate_scholarships) during the normative study period, subject to funding availability. Outstanding applicants are also encouraged to explore the [Hong Kong PhD Fellowship Scheme (HKPFS)](https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hong_kong_phd_fellowship_scheme) and the [HKU Presidential PhD Scholar Programme (HKU-PS)](https://gradsch.hku.hk/prospective_students/fees_scholarships_and_financial_support/hku_presidential_phd_scholar_programme). Please consult these official pages for current stipend rates, allowances, eligibility, and application requirements, and check HKU's [application periods](https://gradsch.hku.hk/prospective_students/application/application_period) for the relevant admission round and fellowship deadlines.
 
 If you are interested, please email me at jiayangl@hku.hk with the following materials:
 
@@ -49,13 +49,13 @@ If you are interested, please email me at jiayangl@hku.hk with the following mat
 
 ### **Postdoctoral Positions**
 
-I am also looking for 1-2 postdoctoral researchers to join my research group in Spring 2026 or Fall 2026. The basic salary is no less than HK$30,000 per month. Outstanding candidates are strongly encouraged to apply for the RGC Postdoctoral Fellowship Scheme (PDFS).
+I am also looking for 1–2 postdoctoral researchers to join my research group in 2027. The basic salary is no less than HK$30,000 per month. Outstanding candidates are strongly encouraged to apply for the RGC Postdoctoral Fellowship Scheme (PDFS).
 
 If you are interested, please email me at jiayangl@hku.hk with the following materials:
 
 - Your up-to-date CV.
 
-- 1--2 of your publications.
+- 1–2 of your publications.
 
 - A research statement detailing your past and current research projects, as well as your future research plans.
 
